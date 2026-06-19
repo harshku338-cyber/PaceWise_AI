@@ -1,0 +1,14 @@
+function ProgressBar({ value }) {
+  return (
+    <div className="progress-container">
+      <div
+        className="progress-fill"
+        style={{ width: `${value}%` }}
+      >
+        {value}%
+      </div>
+    </div>
+  );
+}
+
+export default ProgressBar;
